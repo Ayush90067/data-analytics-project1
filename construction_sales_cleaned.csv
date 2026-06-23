@@ -1,0 +1,36 @@
+order_id,customer_name,city,category,product_name,quantity,unit_price,order_date,Revenue,Month
+1,Ayush Builders,Patna,Bricks,Red Brick,500,8.5,2026-01-10,4250.0,1
+2,Sharma Construction,Delhi,Cement,UltraTech Cement,50,420.0,2026-01-15,21000.0,1
+3,Kumar Associates,Patna,Paint,Asian Paints,20,1800.0,2026-01-20,36000.0,1
+4,ABC Builders,Mumbai,Bricks,Fly Ash Brick,800,7.5,2026-02-05,6000.0,2
+5,XYZ Construction,Delhi,Cement,ACC Cement,100,410.0,2026-02-18,41000.0,2
+6,Patel Builders,Ahmedabad,Bricks,Red Brick,1000,8.5,2026-02-22,8500.0,2
+7,Singh Construction,Patna,Cement,UltraTech Cement,75,420.0,2026-03-01,31500.0,3
+8,Modern Homes,Delhi,Paint,Asian Paints,30,1800.0,2026-03-05,54000.0,3
+9,Green Infra,Mumbai,Bricks,Fly Ash Brick,1200,7.5,2026-03-10,9000.0,3
+10,Royal Builders,Kolkata,Cement,ACC Cement,90,410.0,2026-03-15,36900.0,3
+11,Skyline Projects,Patna,Paint,Berger Paints,25,1700.0,2026-04-01,42500.0,4
+12,Dream Homes,Delhi,Bricks,Red Brick,1500,8.5,2026-04-05,12750.0,4
+13,Future Infra,Mumbai,Cement,UltraTech Cement,60,420.0,2026-04-10,25200.0,4
+14,Elite Construction,Bangalore,Paint,Nerolac Paints,35,1650.0,2026-04-15,57750.0,4
+15,City Builders,Patna,Bricks,Fly Ash Brick,900,7.5,2026-04-20,6750.0,4
+16,Prime Infra,Delhi,Cement,ACC Cement,120,410.0,2026-05-02,49200.0,5
+17,New Era Builders,Kolkata,Paint,Asian Paints,40,1800.0,2026-05-06,72000.0,5
+18,Urban Projects,Mumbai,Bricks,Red Brick,1100,8.5,2026-05-10,9350.0,5
+19,Reliable Constructions,Patna,Cement,UltraTech Cement,85,420.0,2026-05-15,35700.0,5
+20,Apex Builders,Bangalore,Paint,Berger Paints,20,1700.0,2026-05-20,34000.0,5
+21,Mega Infra,Delhi,Bricks,Fly Ash Brick,1400,7.5,2026-06-01,10500.0,6
+22,Capital Builders,Patna,Cement,ACC Cement,95,410.0,2026-06-05,38950.0,6
+23,Sunrise Construction,Mumbai,Paint,Nerolac Paints,50,1650.0,2026-06-10,82500.0,6
+24,BlueSky Projects,Kolkata,Bricks,Red Brick,1300,8.5,2026-06-15,11050.0,6
+25,Vision Builders,Delhi,Cement,UltraTech Cement,70,420.0,2026-06-20,29400.0,6
+26,Smart Infra,Patna,Paint,Asian Paints,45,1800.0,2026-07-01,81000.0,7
+27,National Builders,Mumbai,Bricks,Fly Ash Brick,1000,7.5,2026-07-05,7500.0,7
+28,Pioneer Projects,Bangalore,Cement,ACC Cement,110,410.0,2026-07-10,45100.0,7
+29,Shree Construction,Kolkata,Paint,Berger Paints,30,1700.0,2026-07-15,51000.0,7
+30,Bright Homes,Delhi,Bricks,Red Brick,1600,8.5,2026-07-20,13600.0,7
+31,Dynamic Infra,Patna,Cement,UltraTech Cement,80,420.0,2026-08-01,33600.0,8
+32,Metro Builders,Mumbai,Paint,Asian Paints,55,1800.0,2026-08-05,99000.0,8
+33,Global Projects,Bangalore,Bricks,Fly Ash Brick,1250,7.5,2026-08-10,9375.0,8
+34,Supreme Construction,Delhi,Cement,ACC Cement,100,410.0,2026-08-15,41000.0,8
+35,Everest Builders,Kolkata,Paint,Nerolac Paints,60,1650.0,2026-08-20,99000.0,8
